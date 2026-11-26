@@ -3,8 +3,8 @@ import api from "../lib/api";
 
 const reminderTypeLabel = (value) => {
   const labels = {
-    HOD1_PENDING: "HOD 1 pending",
-    HOD2_PENDING: "HOD 2 pending",
+    HOD1_PENDING: "Requester department approval pending",
+    HOD2_PENDING: "Target department approval pending",
     ENGINEER_PENDING: "Engineer pending",
   };
   return labels[value] || String(value || "-").replaceAll("_", " ");

@@ -6,8 +6,8 @@ import ComplaintDetails from "./ComplaintDetails";
 import RequestDetails from "./RequestDetails";
 
 const ACTION_LABELS = {
-  REQUEST_HOD1_APPROVE: "Request - HOD1 Approved",
-  REQUEST_HOD2_APPROVE_ASSIGN: "Request - HOD2 Approved & Assigned",
+  REQUEST_HOD1_APPROVE: "Request - Requester Department Approved",
+  REQUEST_HOD2_APPROVE_ASSIGN: "Request - Target Department Approved & Assigned",
   REQUEST_FORWARD: "Request - Forwarded",
   REQUEST_CLOSE: "Request - Closed",
 

@@ -16,6 +16,7 @@ import Report from "../pages/Report";
 import Policies from "../pages/PoliciesV2";
 import ReminderManagement from "../pages/ReminderManagement";
 import SubadminActivity from "../pages/subadminActivity";
+import AuditTrail from "../pages/AuditTrail";
 import ComplaintDetailsPage from "../pages/ComplaintDetailsPage";
 import RequestDetailsPage from "../pages/RequestDetailsPage";
 
@@ -58,6 +59,7 @@ export default function Routers() {
               <Route path="/institute" element={<Institute />} />
               <Route path="/contact-list" element={<ContactList />} />
               <Route path="/reminders" element={<ReminderManagement />} />
+              <Route path="/audit-trail" element={<AuditTrail />} />
             </Route>
           </Route>
         </Route>
